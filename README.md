@@ -1,36 +1,28 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Quantitative Options Pricing Dashboard (Web Client)
 
-## Getting Started
+🔗 **Powered by the Python Monte Carlo API Engine:** [Insert Your Backend GitHub URL Here]
 
-First, run the development server:
+A modern, responsive Next.js web application designed to visualize stochastic calculus models and exotic options risk metrics in real-time. 
 
+## 🚀 Architecture
+This repository represents the presentation layer of a decoupled quantitative finance application. It communicates via HTTP POST requests to a separate Python FastAPI backend. The interface allows users to input mathematical market parameters (such as Strike Price, Risk-Free Rate, and Volatility) and dynamically renders the simulation results.
+
+## 📈 Key Features
+* **Stochastic Path Rendering:** Visualizes a subsample of Geometric Brownian Motion paths using Recharts, handling high-density SVG data cleanly.
+* **Dynamic Risk Metrics:** Displays real-time pricing for European, Asian, and Barrier options.
+* **Greeks Visualization:** Maps calculated risk sensitivities (Delta and Vega) directly to the dashboard for hedging analysis.
+* **Modern UI:** Built with Tailwind CSS and Lucide icons for a clean, dark-mode terminal aesthetic common on trading desks.
+
+## 🛠️ Tech Stack
+* **Framework:** Next.js (App Router)
+* **Language:** TypeScript
+* **Styling:** Tailwind CSS
+* **Data Visualization:** Recharts
+
+## ⚙️ Local Setup
+To run the dashboard locally, ensure the Python backend server is running, then execute:
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Navigate to `http://localhost:3000` to interact with the pricing engine.
